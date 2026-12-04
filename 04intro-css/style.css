@@ -3,7 +3,7 @@
 body {
     background-color: #070B0F;
     color: #F4F8FA;
-    font-family: Arial, sans-serif;
+    font-family: 'Roboto', sans-serif;
 }
 
 /* HeroFit Header */
@@ -117,4 +117,12 @@ footer {
 address {
     line-height: 1.8;
     margin-top: 25px;
+}/* Additional CSS Requirements */
+main ul {
+    list-style-type: square;
+}
+
+dl {
+    border: 2px solid #00CFFF;
+    padding: 20px;
 }
