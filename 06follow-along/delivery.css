@@ -1,0 +1,162 @@
+body {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 200;
+    margin: 0;
+    font-size: 16px;
+}
+/* header stuff here */
+header {
+    
+    padding: 1rem 2vw;
+}
+header h1 {
+    margin: 0;
+    color: #9c3335;
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+header p {
+    margin: 0;
+    color: #051522;
+    font-size: 1.22rem;
+    letter-spacing: 2px;
+}
+
+/* navigation stuff here */
+nav {
+    background-color: #051522;
+}
+nav ul {
+    margin: 0;
+    padding: 0 2vw;
+    list-style-type: none;
+    display: flex;
+}
+nav a {
+    display: block;
+    padding: .95rem 1rem .83rem 1rem;
+    font-size: .8rem;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+nav .active a {
+    background-color: #9c3335;
+    color: #ffffff;
+}
+nav a:hover {
+    background-color: #43a0b6;
+}
+
+
+/* main stuff here */
+main {
+    padding: 1rem 2vw;
+}
+
+main h1 {
+    color: #9c3335;
+    font-size: 2.5rem;
+    margin: .5rem 0 .8rem 0;
+}
+main h2 {
+    color: #5c3a2e;
+    margin-bottom: .2rem;
+}
+main p {
+    color: #2f3133;
+    margin: 0 0 .8rem 0;
+    line-height: 150%
+}
+main a {
+    color: #9c3335;
+}
+
+.wrapimage {
+    width: 50%;
+    margin: 0;
+    float: right;
+    margin-left: 2vw;
+}
+.wrapimage img {
+    width: 100%;
+    height: auto;
+}
+.wrapimage figcaption {
+    text-align: center;
+    font-size: .8rem;
+}
+
+
+/* footer stuff here */
+footer {
+    border-top: solid #ccc 2px;
+    text-align: center;
+    color: #024873;
+    font-size: .7rem;
+    padding: 1rem 0;
+    clear: both;
+}
+footer a {
+    color: #024873;
+}
+
+/* web form styles */
+.delivery-form {
+    max-width: 32rem;
+    text-align: left;
+}
+.delivery-form fieldset {
+    border: 1px solid #43a0b6;
+    border-radius: .5rem;
+    margin: 0 0 1.5rem;
+    padding: 1rem;
+}
+.delivery-form legend {
+    color: #9c3335;
+    font-weight: 500;
+    padding: 0 .5rem;
+}
+.delivery-form label {
+    display: block;
+    font-weight: 500;
+    margin: 0 0 .8rem;
+}
+.delivery-form input[type="text"],
+.delivery-form input[type="tel"],
+.delivery-form input[type="email"],
+.delivery-form select,
+.delivery-form textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: .65rem;
+    margin-top: .3rem;
+    border: 1px solid #77838c;
+    border-radius: .35rem;
+    background-color: #f4f8fa;
+    color: #051522;
+    font: inherit;
+}
+.delivery-form .choice {
+    font-weight: 200;
+}
+.delivery-form input[type="submit"] {
+    border: 1px solid #9c3335;
+    border-radius: .5rem;
+    padding: .8rem 1.5rem;
+    background-color: #9c3335;
+    color: #fff;
+    font: inherit;
+    font-weight: 500;
+    cursor: pointer;
+}
+.delivery-form input:focus-visible,
+.delivery-form select:focus-visible,
+.delivery-form textarea:focus-visible {
+    outline: 3px solid #43a0b6;
+    outline-offset: 2px;
+}
