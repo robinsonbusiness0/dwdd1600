@@ -1,0 +1,214 @@
+body {
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    margin: 0;
+    font-size: 16px;
+}
+/* header stuff here */
+header {
+    padding: 1rem 2vw;
+}
+header span {
+    margin: 0;
+    color: #895772;
+    font-size: 2rem;
+    font-weight: 700;
+}
+header p {
+    margin: 0;
+    color: #895772;
+    font-size: 1.22rem;
+    letter-spacing: 2px;
+}
+
+/* navigation stuff here */
+nav {
+    border-top: solid 1px #E0E6E6;
+    
+}
+nav ul {
+    margin: 0;
+    padding: 0 2vw;
+    list-style-type: none;
+    display: flex;
+}
+nav a {
+    display: block;
+    padding: 1.2rem 1rem .3rem 1rem;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #8C501B;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+    border-bottom: solid 2px #fff;
+}
+
+nav .active a {
+    border-bottom: solid 2px #8b5022;
+}
+nav a:hover {
+    color: #000;
+}
+
+
+/* main stuff here */
+main {
+    padding: 1rem 2vw;
+}
+
+main h1 {
+    color: #8b5022;
+    font-size: 2.5rem;
+    margin: .5rem 0 .8rem 0;
+    font-weight: 200;
+}
+main h2 {
+    color: #8b5022;
+    margin-bottom: .2rem;
+}
+main p {
+    color: #333;
+    margin: 0 0 .8rem 0;
+    line-height: 150%;
+    font-size: 1.2rem;
+}
+main a {
+    color: #9c3335;
+}
+
+.angeloGallery {
+    display: flex;
+    flex-wrap: wrap;
+} 
+.angeloGallery section {
+    flex-basis: 50%;
+    margin: 1rem 0;
+    
+}
+.angeloGallery span {
+    display: block;
+    text-align: center; 
+    font-weight: 700;
+    color: #895772;
+}
+.angeloGallery img {
+    width: 98%;
+    height: auto;
+}
+
+
+
+
+/* footer stuff here */
+footer {
+    border-top: solid #895772 1px;
+    text-align: center;
+    color: #8b5022;
+    font-size: .8rem;
+    padding: 1rem 0;
+    clear: both;
+}
+footer a {
+    color: #8b5022;
+}
+
+/* Unit 07: advanced styles */
+* {
+    box-sizing: border-box;
+}
+
+header, nav, main, footer {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #fff;
+}
+
+header img {
+    width: 100px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+nav {
+    background: linear-gradient(to bottom, #fff, #f4e8ed);
+}
+
+.hero {
+    width: 100%;
+    margin: 0 0 1rem;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.angeloGallery section {
+    padding: 0 .5rem;
+}
+
+.angeloGallery img {
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+    transition: box-shadow .2s ease;
+}
+
+.angeloGallery img:hover {
+    box-shadow: 0 5px 16px rgba(70, 43, 34, .45);
+}
+
+.angeloGallery span {
+    padding-top: .5rem;
+}
+
+@media only screen and (max-width: 600px) {
+    header {
+        padding: 1rem;
+    }
+    header img {
+        width: 75px;
+    }
+    nav ul {
+        flex-direction: column;
+        padding: 0;
+    }
+    nav a {
+        padding: .8rem 1rem;
+        border-bottom: 1px solid #e0e6e6;
+    }
+    nav .active a {
+        background-color: #895772;
+        color: #fff;
+        border-bottom: 1px solid #895772;
+    }
+    main {
+        padding: 1rem;
+    }
+    .angeloGallery section {
+        flex-basis: 100%;
+        padding: 0;
+    }
+}
+
+@media only screen and (min-width: 601px) {
+    nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    nav .active a {
+        border-bottom: 3px solid #8b5022;
+    }
+    nav a {
+        padding: 1rem;
+    }
+}
