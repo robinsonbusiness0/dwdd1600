@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Guyton Robinson">
+    <meta name="description" content="Explore HeroFit programs and practice registering for a fitness journey.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <title>HeroFit Registration | Heroes Among Us</title>
+</head>
+<body>
+    <header><img class="site-logo" src="images/logo.svg" alt="HeroFit shield" width="80" height="80"><span>Heroes Among Us | HeroFit</span></header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li class="active"><a href="register.html" aria-current="page">Register</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Start Your HeroFit Journey</h1>
+        <p>Become the hero of your story. Build a stronger body and mind with HeroFit.</p>
+        <p class="form-note">Classroom demonstration only. Use fictional contact information. No enrollment or payment takes place. Fields marked * are required.</p>
+        <form class="hero-form" method="get" action="thanks.html">
+            <fieldset>
+                <legend>About You</legend>
+                <label>First Name *
+                    <input type="text" name="firstName" required>
+                </label>
+                <label>Last Name *
+                    <input type="text" name="lastName" required>
+                </label>
+                <label>Email *
+                    <input type="email" name="email" required>
+                </label>
+                <label>Phone
+                    <input type="tel" name="phone">
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>Your Starting Point</legend>
+                <p class="field-prompt">Choose your experience level.</p>
+                <label class="choice"><input type="radio" name="experience" value="beginner" checked> Beginner</label>
+                <label class="choice"><input type="radio" name="experience" value="returning"> Returning to fitness</label>
+                <label class="choice"><input type="radio" name="experience" value="experienced"> Experienced</label>
+                <label>Which program interests you most?
+                    <select name="program">
+                        <option value="">Choose a program</option>
+                        <option value="core-a">Core A</option>
+                        <option value="core-b">Core B</option>
+                        <option value="breathing-reset">Breathing Reset</option>
+                    </select>
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>Build Your Routine</legend>
+                <p class="field-prompt">Select the activities you would like to explore.</p>
+                <label class="choice"><input type="checkbox" name="interest" value="strength"> Strength training</label>
+                <label class="choice"><input type="checkbox" name="interest" value="mobility"> Stretching and mobility</label>
+                <label class="choice"><input type="checkbox" name="interest" value="mindfulness"> Breathing and mindfulness</label>
+                <label class="choice"><input type="checkbox" name="interest" value="walking"> Walking and daily movement</label>
+                <label>What is one fitness habit you would like to build?
+                    <textarea name="goal" rows="4" placeholder="Example: Build a consistent walking routine."></textarea>
+                </label>
+            </fieldset>
+            <input type="submit" value="Start My Journey">
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 &bull; Guyton Robinson &bull; HeroFit</p>
+    </footer>
+</body>
+</html>
