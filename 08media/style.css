@@ -1,0 +1,371 @@
+/* HeroFit Website Styles */
+
+body {
+    background-color: #070B0F;
+    color: #F4F8FA;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+/* HeroFit Header */
+
+header {
+    background-color: #070B0F;
+    color: #00CFFF;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 3px solid #FF5A00;
+    border-radius: 10px;
+}
+
+header span {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* HeroFit Navigation */
+
+nav {
+    background-color: #111820;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav a {
+    color: #00CFFF;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #FF5A00;
+}
+
+/* Main Website Content */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+h1 {
+    color: #00CFFF;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #FF5A00;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+li {
+    line-height: 1.8;
+}
+
+/* HeroFit Lists and Footer */
+
+main ul,
+main ol {
+    padding-left: 30px;
+    margin-bottom: 25px;
+}
+
+main li {
+    margin-bottom: 10px;
+}
+
+dt {
+    color: #00CFFF;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+dd {
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #111820;
+    color: #F4F8FA;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #FF5A00;
+}
+
+address {
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+.gallery {
+    display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.gallery figure {
+    margin: 0;
+    width: calc((100% - 20px) / 2);
+}
+
+/* Unit 06 registration */
+nav .active a {
+    color: #F4F8FA;
+    border-bottom: 3px solid #FF5A00;
+}
+
+.hero-form {
+    max-width: 640px;
+    text-align: left;
+}
+
+.hero-form fieldset {
+    background-color: #111820;
+    border: 1px solid #77838C;
+    border-radius: 10px;
+    min-width: 0;
+    margin: 0 0 24px;
+    padding: 20px;
+}
+
+.hero-form legend {
+    color: #00CFFF;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.hero-form label {
+    display: block;
+    font-weight: bold;
+    margin: 0 0 16px;
+}
+
+.hero-form .field-prompt {
+    margin: 0 0 12px;
+}
+
+.hero-form input[type="text"],
+.hero-form input[type="email"],
+.hero-form input[type="tel"],
+.hero-form select,
+.hero-form textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    border: 1px solid #77838C;
+    border-radius: 8px;
+    background-color: #F4F8FA;
+    color: #070B0F;
+    font: inherit;
+}
+
+.hero-form .choice {
+    font-weight: normal;
+}
+
+.hero-form .choice input {
+    margin-right: 8px;
+    accent-color: #FF5A00;
+}
+
+.hero-form input[type="submit"] {
+    background-color: #FF5A00;
+    color: #070B0F;
+    border: 2px solid #FF8A00;
+    border-radius: 8px;
+    padding: 14px 24px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-form input:focus-visible,
+.hero-form select:focus-visible,
+.hero-form textarea:focus-visible,
+nav a:focus-visible {
+    outline: 3px solid #00CFFF;
+    outline-offset: 3px;
+}
+
+.form-note {
+    max-width: 640px;
+    color: #F4F8FA;
+}
+
+.hero-link {
+    color: #00CFFF;
+}
+
+/* Unit 08: media and tables */
+.media-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 0;
+    color: #F4F8FA;
+    margin: 0 0 24px;
+}
+.media-table th,
+.media-table td {
+    border: 0;
+    padding: 12px;
+    text-align: left;
+}
+.media-table th {
+    background-color: #00CFFF;
+    color: #070B0F;
+}
+.media-table tbody tr:nth-child(even) {
+    background-color: #182C3A;
+}
+.media-table tbody tr:hover {
+    background-color: #FF8A00;
+    color: #070B0F;
+}
+.media-frame {
+    display: block;
+    border: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 16px 0;
+}
+audio {
+    display: block;
+    max-width: 100%;
+    margin: 16px 0;
+}
+.media-note {
+    font-size: 0.95rem;
+}
+
+/* Unit 07: Advanced CSS */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+}
+header, nav, main, footer {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    text-align: left;
+    background: linear-gradient(120deg, #070B0F, #182C3A);
+}
+.site-logo {
+    width: 80px;
+    height: 80px;
+    max-width: 100px;
+    max-height: 100px;
+    flex-shrink: 0;
+}
+.hero {
+    width: 100%;
+    margin: 0 0 24px;
+}
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.hero figcaption {
+    margin-top: 8px;
+}
+.gallery img {
+    border-radius: 8px;
+    transition: box-shadow .2s ease;
+}
+.gallery img:hover {
+    box-shadow: 0 6px 18px #00CFFF;
+}
+@media only screen and (max-width: 600px) {
+    header {
+        padding: 16px;
+    }
+    header span {
+        font-size: 22px;
+    }
+    .site-logo {
+        width: 64px;
+        height: 64px;
+    }
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    nav li {
+        display: block;
+        margin: 0;
+    }
+    nav a {
+        display: block;
+        padding: 10px;
+        border-bottom: 3px solid transparent;
+    }
+    nav .active a {
+        border-bottom-color: #FF5A00;
+        background-color: #24313D;
+    }
+    main {
+        margin-top: 12px;
+        padding: 16px;
+    }
+    .gallery figure {
+        width: 100%;
+    }
+}
+@media only screen and (min-width: 601px) {
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    nav li {
+        margin: 0 12px;
+    }
+    nav a {
+        display: block;
+        padding: 8px 4px;
+        border-bottom: 3px solid transparent;
+    }
+    nav .active a {
+        border-bottom-color: #FF5A00;
+    }
+}
